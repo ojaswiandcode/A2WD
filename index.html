@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>One Direction Music</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: beige;
+    color: #222;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #d94c33;
+    margin-bottom: 40px;
+    font-size: 28px;
+  }
+
+  
+  .features {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+    text-align: center;
+  }
+
+  .feature {
+    width: 150px;
+  }
+
+  .feature-icon {
+    width: 75px;
+    height: 75px;
+    background: #111;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+  }
+
+  .feature-icon img {
+    width: 40px;
+  }
+
+  .feature p {
+    font-size: 13px;
+    color: #6f695f;
+  }
+
+  h3 {
+    text-align: center;
+    color: #d94c33;
+    font-size: 24px;
+  }
+
+  .cards {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: 260px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  }
+
+  .card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #444;
+  }
+
+  .btn {
+    margin-top: 10px;
+    padding: 7px 25px;
+    border: none;
+    background: #b45d53;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+
+  .products-title {
+    text-align: center;
+    margin-top: 40px;
+    color: #d94c33;
+    font-size: 22px;
+  }
+
+  .products {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+  }
+
+  .product {
+    background: #fff;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.08);
+  }
+
+  .product img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    padding: 10px;
+  }
+
+  .product h4 {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .product small {
+    color: #7a6e5a;
+    font-size: 12px;
+  }
+
+  @media(max-width: 900px) {
+    .products {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Enjoy One Direction Music Anytime</h2>
+
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon"><img src="https://cdn-icons-png.flaticon.com/512/724/724933.png"></div>
+      <h4>Offline Mode</h4>
+      <p>Listen anywhere.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon"><img src="https://cdn-icons-png.flaticon.com/512/727/727245.png"></div>
+      <h4>HD Audio</h4>
+      <p>Crystal clear sound.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828843.png"></div>
+      <h4>No Ads</h4>
+      <p>Non-stop music.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-icon"><img src="https://cdn-icons-png.flaticon.com/512/318/318276.png"></div>
+      <h4>Unlimited Skips</h4>
+      <p>Next song instantly.</p>
+    </div>
+  </div>
+
+ 
+  <h3>Featured One Direction Members</h3>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="Harry.webp" alt="">
+      <h4>Harry Styles</h4>
+      <p>Lead vocals & fashion icon.</p>
+      <button class="btn">Register</button>
+    </div>
+
+    <div class="card">
+      <img src="Zayn.jpeg" alt="">
+      <h4>Zayn Malik</h4>
+      <p>Smooth vocals & RnB style.</p>
+      <button class="btn">Register</button>
+    </div>
+
+    <div class="card">
+      <img src="Niall.webp" alt="">
+      <h4>Niall Horan</h4>
+      <p>Guitarist & songwriter.</p>
+      <button class="btn">Register</button>
+    </div>
+
+  </div>
+
+ 
+  <h3 class="products-title">Latest Releases</h3>
+
+  <div class="products">
+
+    <div class="product">
+      <img src="MM.jpeg">
+      <div class="product-info">
+        <h4>Midnight Memories</h4>
+        <small>Album</small>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="4.jpeg">
+      <div class="product-info">
+        <h4>Four</h4>
+        <small>Album</small>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="TMH.jpeg">
+      <div class="product-info">
+        <h4>Take Me Home</h4>
+        <small>Album</small>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="MITAM.jpeg">
+      <div class="product-info">
+        <h4>Made in the A.M.</h4>
+        <small>Album</small>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="UAN.jpeg">
+      <div class="product-info">
+        <h4>Up All Night</h4>
+        <small>Album</small>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
